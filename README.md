@@ -1,44 +1,38 @@
-# vue3
+# ⚡ Vue3Spark Starter
 
-This template should help get you started developing with Vue 3 in Vite.
+![Vue 3](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
+![Vite](https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-## Recommended IDE Setup
+Un template moderno y listo para usar con Vue 3, Vite y Tailwind CSS. Perfecto para comenzar proyectos personales sin la molestia de la configuración inicial.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## ✨ Características
 
-## Recommended Browser Setup
+- ⚡ **Vue 3** - Composition API y `<script setup>`
+- 🚀 **Vite** - Build tool ultra rápido
+- 🎨 **Tailwind CSS 3** - Utilidades CSS listas
+- 📱 **Diseño Responsive** - Mobile-first
+- 🎯 **Vue Router** - Configuración básica incluida
+- 🔍 **ESLint + Prettier** - Code quality y formateo
+- 📦 **Componentes Base** - Estructura organizada
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) 
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## 📸 Capturas de Pantalla
+![Home](./capturas/Home.PNG)
 
-## Customize configuration
+## 🚀 Comenzar
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+### Usar este Template
 
-## Project Setup
+```bash
+# Usar degit
+npx degit hectorsolpest/vue3-tailwind mi-proyecto
 
-```sh
+# O clonar directamente
+git clone https://github.com/hectorsolpest/vue3-tailwind.git mi-proyecto
+cd mi-proyecto
+
+# Instalar dependencias
 npm install
-```
 
-### Compile and Hot-Reload for Development
-
-```sh
+# Ejecutar en desarrollo
 npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
-```
